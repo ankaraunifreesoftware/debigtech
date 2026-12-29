@@ -36,6 +36,7 @@ Everything you need to become a privacy wizard. This section has two subsections
 #### Subsection 2
 
 - [AlternativeTo](https://alternativeto.net/) is a free service that helps you find better alternatives to the products you love and hate. Used extensively to build this guide.
+- [Altworthy](https://altworthy.com/) helps you find alternatives to Google and other Big Tech services and check who owns each one.
 - [block-all-google.sh](https://github.com/wesaphzt/block-all-google) is a script for blocking everything Google at the network level. This can and probably will break other alternatives that rely on Google to serve content.
 - [Databunker](https://databunker.org/) is a network-based, self-hosted, GDPR compliant, secure database for personal data or PII.
 - [ethical.net](https://ethical.net/) is a not-for-profit project building a collaborative, online directory of ethical companies of all kinds.
